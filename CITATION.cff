@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this benchmark suite or operational specification, please cite it as below."
+title: "verifiable-adaptive-lag-bench: Clean-Room Verifiable Telemetry, Bounded Closed-Loop LAG Control, and Four-Plane Stateful Rollback Benchmark Suite"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "Apache-2.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Jingxin"
+    orcid: "https://orcid.org/0009-0004-0672-2669"
+    email: "jingxiny@stanford.edu"
+keywords:
+  - link-aggregation-group
+  - ai-data-center-networking
+  - rocev2
+  - verifiable-telemetry
+  - stateful-rollback
+  - ocp-sai
+  - sonic
